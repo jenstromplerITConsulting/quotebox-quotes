@@ -1,0 +1,302 @@
+[
+  {
+    "id": "1",
+    "text": "Der beste Zeitpunkt, einen Baum zu pflanzen, war vor 20 Jahren. Der zweitbeste Zeitpunkt ist jetzt.",
+    "author": "Chinesisches Sprichwort",
+    "category": "motivation"
+  },
+  {
+    "id": "2",
+    "text": "Das Glück deines Lebens hängt von der Beschaffenheit deiner Gedanken ab.",
+    "author": "Marc Aurel",
+    "category": "glueck"
+  },
+  {
+    "id": "3",
+    "text": "In der Mitte von Schwierigkeiten liegen die Möglichkeiten.",
+    "author": "Albert Einstein",
+    "category": "erfolg"
+  },
+  {
+    "id": "4",
+    "text": "Liebe ist das Einzige, was sich verdoppelt, wenn man es teilt.",
+    "author": "Albert Schweitzer",
+    "category": "liebe"
+  },
+  {
+    "id": "5",
+    "text": "Achte auf deine Gedanken, denn sie werden zu Worten. Achte auf deine Worte, denn sie werden zu Handlungen.",
+    "author": "Dalai Lama",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "6",
+    "text": "Der Weg ist das Ziel.",
+    "author": "Konfuzius",
+    "category": "weisheit"
+  },
+  {
+    "id": "7",
+    "text": "Ein wahrer Freund ist jemand, der alles von dir weiß und dich trotzdem liebt.",
+    "author": "Elbert Hubbard",
+    "category": "freundschaft"
+  },
+  {
+    "id": "8",
+    "text": "Das Leben ist das, was passiert, während du eifrig dabei bist, andere Pläne zu machen.",
+    "author": "John Lennon",
+    "category": "leben"
+  },
+  {
+    "id": "9",
+    "text": "Erfolg ist nicht der Schlüssel zum Glück. Glück ist der Schlüssel zum Erfolg.",
+    "author": "Albert Schweitzer",
+    "category": "erfolg"
+  },
+  {
+    "id": "10",
+    "text": "Die größte Entdeckung meiner Generation ist, dass Menschen ihr Leben ändern können, indem sie ihre Geisteshaltung ändern.",
+    "author": "William James",
+    "category": "motivation"
+  },
+  {
+    "id": "11",
+    "text": "Sei du selbst die Veränderung, die du dir wünschst für diese Welt.",
+    "author": "Mahatma Gandhi",
+    "category": "motivation"
+  },
+  {
+    "id": "12",
+    "text": "Der einzige Weg, großartige Arbeit zu leisten, ist zu lieben, was man tut.",
+    "author": "Steve Jobs",
+    "category": "erfolg"
+  },
+  {
+    "id": "13",
+    "text": "Es ist nicht wenig Zeit, die wir haben, sondern es ist viel Zeit, die wir nicht nutzen.",
+    "author": "Seneca",
+    "category": "weisheit"
+  },
+  {
+    "id": "14",
+    "text": "Die Zukunft gehört denen, die an die Schönheit ihrer Träume glauben.",
+    "author": "Eleanor Roosevelt",
+    "category": "motivation"
+  },
+  {
+    "id": "15",
+    "text": "Glück ist kein Ziel, sondern eine Art zu reisen.",
+    "author": "Roy Goodman",
+    "category": "glueck"
+  },
+  {
+    "id": "16",
+    "text": "Der Pessimist sieht in jeder Chance eine Bedrohung. Der Optimist sieht in jeder Bedrohung eine Chance.",
+    "author": "Winston Churchill",
+    "category": "erfolg"
+  },
+  {
+    "id": "17",
+    "text": "Wer liebt, wird geliebt werden.",
+    "author": "Johann Wolfgang von Goethe",
+    "category": "liebe"
+  },
+  {
+    "id": "18",
+    "text": "Achtsamkeit bedeutet, dem gegenwärtigen Augenblick absichtsvoll und ohne zu urteilen Aufmerksamkeit zu schenken.",
+    "author": "Jon Kabat-Zinn",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "19",
+    "text": "Ein Leben ohne Freunde ist wie eine Reise ohne Gasthaus.",
+    "author": "Demokrit",
+    "category": "freundschaft"
+  },
+  {
+    "id": "20",
+    "text": "Das Leben besteht nicht darin, sich selbst zu finden. Das Leben besteht darin, sich selbst zu erschaffen.",
+    "author": "George Bernard Shaw",
+    "category": "leben"
+  },
+  {
+    "id": "21",
+    "text": "Der Erfolg ist die Summe kleiner Anstrengungen, die Tag für Tag wiederholt werden.",
+    "author": "Robert Collier",
+    "category": "erfolg"
+  },
+  {
+    "id": "22",
+    "text": "Es gibt nur zwei Tage im Jahr, an denen man nichts tun kann: Gestern und Morgen.",
+    "author": "Dalai Lama",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "23",
+    "text": "Die Liebe ist die stärkste Macht der Welt, und doch ist sie die demütigste, die man sich vorstellen kann.",
+    "author": "Mahatma Gandhi",
+    "category": "liebe"
+  },
+  {
+    "id": "24",
+    "text": "Wer sein Ziel kennt, findet den Weg.",
+    "author": "Laozi",
+    "category": "weisheit"
+  },
+  {
+    "id": "25",
+    "text": "Die größte Offenbarung ist die Stille.",
+    "author": "Laozi",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "26",
+    "text": "Glücklich ist nicht, wer anderen so vorkommt, sondern wer sich selbst dafür hält.",
+    "author": "Seneca",
+    "category": "glueck"
+  },
+  {
+    "id": "27",
+    "text": "Ein Freund ist ein Mensch, vor dem man laut denken kann.",
+    "author": "Ralph Waldo Emerson",
+    "category": "freundschaft"
+  },
+  {
+    "id": "28",
+    "text": "Das Leben ist zu kurz, um klein zu denken.",
+    "author": "Tim Ferriss",
+    "category": "leben"
+  },
+  {
+    "id": "29",
+    "text": "Es ist nicht entscheidend, wie oft du hinfällst, sondern wie oft du wieder aufstehst.",
+    "author": "Vince Lombardi",
+    "category": "motivation"
+  },
+  {
+    "id": "30",
+    "text": "Wer aufhört, besser werden zu wollen, hört auf, gut zu sein.",
+    "author": "Marie von Ebner-Eschenbach",
+    "category": "erfolg"
+  },
+  {
+    "id": "31",
+    "text": "Atme tief ein und lass los, was du nicht kontrollieren kannst.",
+    "author": "Unbekannt",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "32",
+    "text": "Wo Liebe wächst, gedeiht das Leben.",
+    "author": "Mahatma Gandhi",
+    "category": "liebe"
+  },
+  {
+    "id": "33",
+    "text": "Ein weiser Mann macht nicht alle Fehler selbst. Er gibt auch anderen eine Chance.",
+    "author": "Winston Churchill",
+    "category": "weisheit"
+  },
+  {
+    "id": "34",
+    "text": "Glück ist, wenn der Verstand tanzt und das Herz atmet.",
+    "author": "Unbekannt",
+    "category": "glueck"
+  },
+  {
+    "id": "35",
+    "text": "Freundschaft ist die Blüte des Augenblicks und die Frucht der Zeit.",
+    "author": "Alfred de Musset",
+    "category": "freundschaft"
+  },
+  {
+    "id": "36",
+    "text": "Das Leben ist wie Fahrradfahren. Um die Balance zu halten, musst du in Bewegung bleiben.",
+    "author": "Albert Einstein",
+    "category": "leben"
+  },
+  {
+    "id": "37",
+    "text": "Es ist nie zu spät, das zu werden, was du hättest sein können.",
+    "author": "George Eliot",
+    "category": "motivation"
+  },
+  {
+    "id": "38",
+    "text": "Scheitern ist nur die Gelegenheit, intelligenter von vorne anzufangen.",
+    "author": "Henry Ford",
+    "category": "erfolg"
+  },
+  {
+    "id": "39",
+    "text": "Im gegenwärtigen Moment liegt alle Kraft, die du brauchst.",
+    "author": "Eckhart Tolle",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "40",
+    "text": "Liebe ist nicht nur ein Gefühl, es ist auch eine Kunst.",
+    "author": "Honoré de Balzac",
+    "category": "liebe"
+  },
+  {
+    "id": "41",
+    "text": "Die Weisheit eines Menschen misst man nicht nach seiner Erfahrung, sondern nach seiner Fähigkeit, Erfahrungen zu machen.",
+    "author": "George Bernard Shaw",
+    "category": "weisheit"
+  },
+  {
+    "id": "42",
+    "text": "Das Geheimnis des Glücks liegt nicht im Besitz, sondern im Geben.",
+    "author": "André Gide",
+    "category": "glueck"
+  },
+  {
+    "id": "43",
+    "text": "Ein Freund ist einer, der dein Lächeln sieht und trotzdem weiß, dass deine Seele weint.",
+    "author": "Unbekannt",
+    "category": "freundschaft"
+  },
+  {
+    "id": "44",
+    "text": "Das Leben ist ein Geschenk, das man täglich neu auspacken darf.",
+    "author": "Unbekannt",
+    "category": "leben"
+  },
+  {
+    "id": "45",
+    "text": "Glaube an dich selbst und alles ist möglich.",
+    "author": "Unbekannt",
+    "category": "motivation"
+  },
+  {
+    "id": "46",
+    "text": "Der Unterschied zwischen gewöhnlich und außergewöhnlich ist das kleine Extra.",
+    "author": "Jimmy Johnson",
+    "category": "erfolg"
+  },
+  {
+    "id": "47",
+    "text": "Beginne jeden Tag mit einem dankbaren Herzen.",
+    "author": "Roy T. Bennett",
+    "category": "achtsamkeit"
+  },
+  {
+    "id": "48",
+    "text": "Die beste Zeit zu lieben ist jetzt.",
+    "author": "Mark Twain",
+    "category": "liebe"
+  },
+  {
+    "id": "49",
+    "text": "Weisheit ist nicht das Ergebnis der Schulbildung, sondern des lebenslangen Versuchs, sie zu erwerben.",
+    "author": "Albert Einstein",
+    "category": "weisheit"
+  },
+  {
+    "id": "50",
+    "text": "Glück findet man nicht am Ende des Weges, sondern auf dem Weg selbst.",
+    "author": "Unbekannt",
+    "category": "glueck"
+  }
+]
